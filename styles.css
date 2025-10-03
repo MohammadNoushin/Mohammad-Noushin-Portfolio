@@ -328,10 +328,42 @@ section h2 {
 /* ===========================
    Contact Section
 =========================== */
-.contact p {
-  margin-bottom: 12px;
-  font-size: 1.1rem;
+.section-title {
+  color: #2965f1;
+  font-size: 28px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
+.contact-info {
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.contact-info i {
+  color: #2965f1;
+  margin-right: 10px;
+}
+
+.contact-info a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.contact-info a:hover {
+  color: #2965f1;
+}
+
+.collab {
+  margin-top: 15px;
+  font-style: italic;
+  color: #555;
+}
+
 
 /* ===========================
    Footer
